@@ -1,14 +1,18 @@
 {
   "name": "@panjoh/react-inversify-view-models",
-  "version": "1.0.1",
-  "description": "'A view model hook system with dependency injection for react'",
+  "version": "1.0.2",
+  "description": "Type-safe ViewModel hooks with Inversify-powered dependency injection for React",
   "keywords": [
     "react",
-    "view",
-    "models",
-    "dependency",
-    "injection",
-    "inversify"
+    "hooks",
+    "viewmodel",
+    "mvvm",
+    "dependency-injection",
+    "di",
+    "inversify",
+    "typescript",
+    "ioc",
+    "react-hooks"  
   ],
   "license": "ISC",
   "author": "Giannis Pandis (johannespandis@gmail.com)",
@@ -26,8 +30,12 @@
     "inversify": "^8.3.1",
     "react": "^19.3.1"
   },
+  "homepage": "https://github.com/PanJoh/react-inversify-view-models",
   "repository": {
     "type": "git",
     "url": "https://github.com/PanJoh/react-inversify-view-models"
+  },
+  "bugs": {
+    "url": "https://github.com/PanJoh/react-inversify-view-models/issues"
   }
 }
