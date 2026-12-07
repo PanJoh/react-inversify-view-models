@@ -1,0 +1,29 @@
+on:
+    workflow_call:
+        inputs:
+            artifact-name:
+                type: string
+                required: true
+        secrets:
+            npm_auth_token:
+                required: true
+
+jobs:
+    publish:
+        runs-on: ubuntu-latest
+        steps:
+            - uses: actions/checkout@v7
+            - uses: actions/download-artifact@v7
+              with:
+                name: ${{inputs.artifact-name}}
+                path: libs/view-models/dist
+            - uses: actions/setup-node@v7
+              with:
+                node-version: '24'
+                registry-url: https://registry.npmjs.org
+            - run: |
+                cd libs/view-models
+                npm publish --access public
+              env:
+                NODE_AUTH_TOKEN: ${{secrets.npm_auth_token}}
+                

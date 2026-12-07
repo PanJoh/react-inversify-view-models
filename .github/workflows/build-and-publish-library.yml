@@ -1,0 +1,16 @@
+on:
+ push:
+    tags:
+        - 'v[0-9]+.[0-9]+.[0.9]+'
+
+jobs:
+    build:
+        uses: ./.github/workflows/build-and-upload-library.yml
+        with:
+            artifact-name: view-models-library
+    publis:
+        uses: ./.github/workflows/download-and-publish
+        with:
+            artifact-name: view-models-library
+        secrets:
+            npm_auth_token: ${{ secrets.NPM_AUTH_TOKEN }}
