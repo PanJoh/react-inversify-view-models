@@ -25,5 +25,9 @@
   "dependencies": {
     "inversify": "^8.3.1",
     "react": "^19.3.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PanJoh/react-inversify-view-models"
   }
 }
