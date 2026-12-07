@@ -1,0 +1,5 @@
+{
+    "workspaces": [
+        "libs/view-models"
+    ]
+}

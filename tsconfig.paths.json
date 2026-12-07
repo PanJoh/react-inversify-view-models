@@ -1,0 +1,7 @@
+{
+    "compilerOptions": {
+        "paths": {
+            "@panjoh/react-inversify-view-models": ["./libs/view-models/src/index.ts"]
+        }
+    }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "@panjoh/react-inversify-view-models",
+  "version": "1.0.0",
+  "description": "'A view model hook system with dependency injection for react'",
+  "keywords": [
+    "react",
+    "view",
+    "models",
+    "dependency",
+    "injection",
+    "inversify"
+  ],
+  "license": "ISC",
+  "author": "Giannis Pandis (johannespandis@gmail.com)",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "inversify": "^8.3.1",
+    "react": "^19.3.1"
+  }
+}
