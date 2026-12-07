@@ -8,7 +8,8 @@ jobs:
         uses: ./.github/workflows/build-and-upload-library.yml
         with:
             artifact-name: view-models-library
-    publis:
+    publish:
+        needs: build
         uses: ./.github/workflows/download-and-publish-library.yml
         with:
             artifact-name: view-models-library
