@@ -1,6 +1,6 @@
 {
   "name": "@panjoh/react-inversify-view-models",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Type-safe ViewModel hooks with Inversify-powered dependency injection for React",
   "keywords": [
     "react",
